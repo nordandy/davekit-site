@@ -1,0 +1,26 @@
+:root{color-scheme:dark;--ink:#ecebe6;--muted:#a9a8a2;--line:#ffffff16;--bg:#131415}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 'IBM Plex Sans',sans-serif}
+header{height:64px;padding:0 36px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.wordmark{font-size:21px;letter-spacing:-.6px;font-weight:500;color:var(--ink);text-decoration:none}.wordmark span{font-weight:400}
+.back{color:var(--muted);font:12px 'IBM Plex Mono',monospace;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+.back:hover{color:var(--ink);border-color:#ffffff40}
+main{width:min(760px,100%);margin:0 auto;padding:56px 36px 80px}
+.head{display:flex;align-items:center;gap:22px;margin-bottom:44px}
+.logo{flex:none;height:72px;width:72px;border-radius:50%;display:grid;place-items:center;background:var(--accent);font:600 30px 'IBM Plex Sans',sans-serif;color:#fff;letter-spacing:.02em}
+h1{font-size:28px;font-weight:400;letter-spacing:-.7px;margin:0}
+.lede{margin:4px 0 0;color:var(--muted)}
+h2{font-size:13px;font-weight:500;font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:48px 0 14px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:16px;font-weight:500;margin:26px 0 6px}
+p,li{color:#d6d5cf}p{margin:0 0 12px}
+ol,ul{margin:0 0 12px;padding-left:22px}li{margin:4px 0}
+strong{font-weight:500;color:var(--ink)}
+a{color:var(--ink);text-decoration-color:#ffffff50;text-underline-offset:3px}a:hover{text-decoration-color:var(--ink)}
+code,kbd{font:13px 'IBM Plex Mono',monospace;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:2px;padding:1px 5px}
+.open{display:inline-block;margin-top:18px;padding:9px 16px;background:var(--accent);color:#fff;text-decoration:none;font:500 14px 'IBM Plex Sans',sans-serif;border-radius:2px}
+.open:hover{filter:brightness(1.12)}
+.note{border-left:2px solid var(--accent);padding:2px 0 2px 16px;color:var(--muted)}
+.tag{display:inline-block;margin-top:10px;padding:3px 6px;border:1px solid #ffffff26;border-radius:2px;color:var(--muted);font:11px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+footer{padding:18px 36px;color:var(--muted);font:12px 'IBM Plex Mono',monospace;border-top:1px solid var(--line)}
+a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media(max-width:600px){header{padding:0 20px}main{padding:36px 20px 60px}.head{gap:16px}.logo{height:56px;width:56px;font-size:24px}h1{font-size:24px}footer{padding:18px 20px}}

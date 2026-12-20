@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DAVE Diffusion: info and instructions</title><meta name="description" content="How DAVE Diffusion works, and how to get and add your API keys."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../info.css"></head>
+<body style="--accent:#e5483a">
+<header><a class="wordmark" href="/">DAVE <span>KIT</span></a><a class="back" href="/">← All apps</a></header>
+<main>
+<div class="head"><div class="logo" aria-hidden="true">DD</div><div><h1>Diffusion</h1><p class="lede">Explore light, materials and atmosphere in architectural images.</p></div></div>
+
+<p>DAVE Diffusion turns a picture of your project into a realistic image with AI: a render, a screenshot from Rhino or SketchUp, a sketch, or a 3D model placed on the real site. You point out what should change with notes on the image and a few words, and choose light, weather and mood. Every result is a new image; the original is never changed.</p>
+<p>It is free. You use your own API keys and pay the providers directly. No account, no fee, no credits, no mark-up.</p>
+<a class="open" href="https://dave.nordstrom-andreas.workers.dev/diffusion/">Open DAVE Diffusion</a>
+
+<h2>Before you start</h2>
+<ul>
+<li>Use <strong>Chrome or Edge</strong> on a computer. Diffusion is not made for phones.</li>
+<li>Without a key, Diffusion runs in <strong>demo mode</strong>: everything works, but images are grey placeholders and nothing is paid. Add an OpenAI key to make real images.</li>
+<li>Your projects are kept in this browser. Save a project as a file to keep it safe or move it to another computer.</li>
+</ul>
+
+<h2>How it works</h2>
+<h3>1. Start with an image</h3>
+<p>The start screen has three ways in:</p>
+<ul>
+<li><strong>Choose file</strong>: an image from your computer. You can also paste one with <kbd>Ctrl V</kbd>.</li>
+<li><strong>Photo match</strong>: your own photo of the site and a 3D model (GLB, glTF or OBJ). Place the model in the photo by clicking matching corners in the model and the photo. Two points at the foot of the building and two high up work best. <strong>Use as source</strong> makes it an image.</li>
+<li><strong>Site</strong>: place a GLB model on the real site in Google 3D, find the view, and capture it. Needs a Google Maps key (below).</li>
+</ul>
+<h3>2. Say what you want</h3>
+<ul>
+<li><strong>Notes</strong>: draw on the image with <strong>Lasso</strong> or <strong>Arrow</strong> and write what should happen there.</li>
+<li><strong>Chat</strong>: write an instruction for the next image, or ask a question.</li>
+<li><strong>Light</strong>: place, date, time and weather. The sun is calculated for the real place.</li>
+<li><strong>Look</strong>: style reference, mood, depth of field, people and more.</li>
+<li><strong>Format</strong> and <strong>References</strong>: the image size, and pictures of materials or objects to use.</li>
+</ul>
+<h3>3. Generate</h3>
+<p>Drag <strong>Generate</strong> all the way, or press <kbd>Ctrl Enter</kbd>. The estimated cost is shown before you send. The new image is placed under the one it came from, so you can try several directions and go back. <strong>Tree</strong> shows them all.</p>
+<h3>4. Refine and export</h3>
+<ul>
+<li><strong>Zoom area</strong> works on a part of the image at full detail; <strong>Merge back</strong> puts it back seamlessly.</li>
+<li><strong>Use again</strong> brings back everything an image was made with.</li>
+<li><strong>Export</strong> saves PNG, JPEG or TIFF at the size you need.</li>
+</ul>
+<p>Press <kbd>?</kbd> in Diffusion for all keyboard shortcuts.</p>
+
+<h2>Your API keys</h2>
+<p>Keys are added under <strong>Settings</strong> (top right). They stay in your browser and are only sent to the provider when you use it. Tick <em>Remember the key</em> to keep it on this computer; otherwise it is forgotten when you close the tab.</p>
+
+<h3>OpenAI key: for images and chat (needed)</h3>
+<ol>
+<li>Go to <a href="https://platform.openai.com/" target="_blank" rel="noopener">platform.openai.com</a> and sign in or create an account. This is the developer platform, separate from a ChatGPT subscription.</li>
+<li>Under <strong>Billing</strong>, add a payment method and some credit. Set a monthly limit if you like.</li>
+<li>Open <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">API keys</a> and choose <strong>Create new secret key</strong>. Copy it; it starts with <code>sk-</code> and is shown only once.</li>
+<li>In Diffusion: <strong>Settings → API key</strong>, paste it, and turn off <strong>Demo mode</strong>.</li>
+</ol>
+<p class="note">Use a separate key for DAVE with a spending limit. If OpenAI asks you to verify your organisation before image models work, follow their steps under Settings on the platform.</p>
+
+<h3>Google Maps key: for Site (only if you use Site)</h3>
+<ol>
+<li>Go to the <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud console</a> and create a project.</li>
+<li>Turn on <strong>billing</strong> for the project. Google includes a free monthly amount; normal use of Site usually stays within it.</li>
+<li>Under <strong>APIs &amp; Services → Library</strong>, enable <strong>Maps JavaScript API</strong> and <strong>Geocoding API</strong>.</li>
+<li>Under <strong>APIs &amp; Services → Credentials</strong>, choose <strong>Create credentials → API key</strong>.</li>
+<li>Restrict the key: under <em>Application restrictions</em> choose <strong>Websites</strong> and add <code>https://davekit.com/*</code>. Under <em>API restrictions</em>, allow only the two APIs above.</li>
+<li>In Diffusion: <strong>Settings → Google Maps for Site</strong>, paste the key.</li>
+</ol>
+
+<h2>Privacy</h2>
+<ul>
+<li>Projects, images, settings and keys stay in your browser.</li>
+<li>When you press Generate, the image you work from, its notes, references and your instruction go to OpenAI. Chat messages go to OpenAI's text model.</li>
+<li>A model you place in <strong>Site</strong> is uploaded to DAVE's server so Google 3D can show it. It is deleted within a day and is not shared or used for anything else.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+<li><strong>Google imagery.</strong> Google allows images of Google 3D in proposals, reports and presentations, with its attribution kept and shown as a visualisation, not in advertising. Google does not allow images of Street View: in Street View, the capture is Google 3D seen from the Street View camera. You are responsible for your use of the images.</li>
+<li><strong>Large models.</strong> Very large models (over 300 MB) are not simplified on the web. Export a lighter GLB.</li>
+<li><strong>Early alpha.</strong> Things may change and break. Save your projects as files.</li>
+</ul>
+<p>Questions or problems: <a href="mailto:hello@davekit.com?subject=DAVE%20Diffusion">hello@davekit.com</a></p>
+</main>
+<footer>DAVE KIT / DIFFUSION</footer>
+</body></html>

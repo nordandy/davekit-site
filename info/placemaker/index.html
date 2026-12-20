@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DAVE Placemaker: info and instructions</title><meta name="description" content="How DAVE Placemaker works, and the optional API key."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="../info.css"></head>
+<body style="--accent:oklch(.64 .11 195)">
+<header><a class="wordmark" href="/">DAVE <span>KIT</span></a><a class="back" href="/">← All apps</a></header>
+<main>
+<div class="head"><div class="logo" aria-hidden="true">DP</div><div><h1>Placemaker</h1><p class="lede">Find a place. Bring its terrain, buildings and maps to your model.</p></div></div>
+
+<p>DAVE Placemaker makes a site model from open data. Search for a place, drag an area, tick the layers you want, and download files for Rhino, Revit, AutoCAD and Illustrator. Everything lines up in the same coordinates, ready to work in.</p>
+<p>It is free, and no key is needed.</p>
+<a class="open" href="https://dave.nordstrom-andreas.workers.dev/placemaker/">Open DAVE Placemaker</a>
+
+<h2>Before you start</h2>
+<ul>
+<li>Use <strong>Chrome or Edge</strong> on a computer. Then the files are saved straight to a folder you choose; in other browsers they come as a zip file.</li>
+<li>Coverage is best in Norway (1 m terrain, property lines, flood and quick clay zones). The rest of the Nordics and Europe get open European and global data.</li>
+</ul>
+
+<h2>How it works</h2>
+<h3>1. Find the place</h3>
+<p>Search for an address or place in the top bar (<kbd>Ctrl K</kbd>), or move the map by hand.</p>
+<h3>2. Choose the area</h3>
+<p>Press <kbd>R</kbd> and drag an area on the map. Width and height can be typed exactly; <strong>Square</strong> makes it square. Large areas work too: the resolution is lowered until it fits, and the download tells you what was done.</p>
+<h3>3. Tick the layers</h3>
+<ul>
+<li><strong>Terrain</strong>: height model and contour lines.</li>
+<li><strong>Buildings</strong>: closed volumes from OpenStreetMap, with measured heights where they exist.</li>
+<li><strong>Map</strong>: roads, railways, water, green areas and land use.</li>
+<li><strong>Aerial photo</strong>, <strong>Trees</strong>, and in Norway <strong>Property lines</strong> and <strong>Restrictions</strong>.</li>
+<li><strong>Found here</strong>: open GIS data published for the area, such as zoning plans. Tick what you want to add.</li>
+</ul>
+<h3>4. Look at it in 3D</h3>
+<p>Press <kbd>3</kbd> or choose <strong>3D</strong> to see what you will download. <strong>Hide</strong> (<kbd>X</kbd>) removes houses and trees you click; they are left out of the files.</p>
+<h3>5. Download</h3>
+<p>Choose formats under <strong>Export</strong> and download:</p>
+<ul>
+<li><strong>2D</strong>: DXF with named layers, SVG, and PDF with real layers for Illustrator.</li>
+<li><strong>3D</strong>: 3DM for Rhino, OBJ and GLB.</li>
+<li><strong>Raster</strong>: terrain height as GeoTIFF, hillshade, and the aerial photo with a world file.</li>
+<li><strong>3D print</strong>: choose a printer and scale, and get an STL ready to print.</li>
+</ul>
+<p>Every download includes a <code>README.txt</code> with the coordinate system, origin, sources and licences. Credit the sources as it says.</p>
+
+<h2>API key (optional)</h2>
+<p>Placemaker works without any key. One key is optional:</p>
+<h3>ArcGIS key: sharper aerial photos</h3>
+<p>Where there is no open aerial photo (Oslo, Bergen and Helsinki have one), the photo is Sentinel-2 at 10 m. With an ArcGIS key it is Esri World Imagery, down to about 0.5 m.</p>
+<ol>
+<li>Create an account on the <a href="https://location.arcgis.com/" target="_blank" rel="noopener">ArcGIS Location Platform</a>.</li>
+<li>In your account, create an <strong>API key</strong> with access to basemaps.</li>
+<li>In Placemaker: <strong>Settings → ArcGIS API key</strong>, paste it.</li>
+</ol>
+<p class="note">The key stays in your browser. Your own ArcGIS account and its terms decide what you may download.</p>
+
+<h2>Privacy</h2>
+<ul>
+<li>Projects and settings stay in your browser. A project can be saved as a small file.</li>
+<li>Map data is fetched from the open services for the place. Services that do not allow direct requests from a browser go through DAVE's server, which passes them on and keeps nothing.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+<li>Open data can be incomplete or out of date. Check what matters before you rely on it.</li>
+<li>DWG is not written; open the DXF in the same programs.</li>
+<li><strong>Early alpha.</strong> Things may change and break.</li>
+</ul>
+<p>Questions or problems: <a href="mailto:hello@davekit.com?subject=DAVE%20Placemaker">hello@davekit.com</a></p>
+</main>
+<footer>DAVE KIT / PLACEMAKER</footer>
+</body></html>
